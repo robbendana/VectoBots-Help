@@ -33,7 +33,7 @@ Also good to know:
 
 ## Our picks, and what to do when one is sold out
 
-Good servers sell out. **Check that a plan can be ordered before you plan around it**, and if it is sold out, take the next one on its list. Stock checked on **November 23, 2026**.
+Good servers sell out. **Check that a plan can be ordered before you plan around it**, and if it is sold out, take the next one on its list. Stock last checked **November 23, 2026**, and OVHcloud again on **December 1, 2026**: VPS-2, VPS-3 and VPS-4 were all sold out in the US that day.
 
 **For a team of up to 6 (6 CPUs, 12 GB):**
 
@@ -43,9 +43,9 @@ Good servers sell out. **Check that a plan can be ordered before you plan around
 
 **For one person, or you and 2 or 3 people (4 CPUs, 8 GB):**
 
-1. **OVHcloud VPS-2**, about US$10 a month with no commitment (from US$8.50 on 12 months). **Orderable on November 23, 2026**, in the US East (Virginia) location only, with 75 GB of disk.
+1. **OVHcloud VPS-2**, about US$10 a month with no commitment (from US$8.50 on 12 months). **Sold out in the US on December 1, 2026** (it was orderable in Virginia on November 23). Check again before you plan around it. With 75 GB of disk.
    - **Need more disk?** OVHcloud sells extra disk space for VPS-2 (the configurator offers 50, 100, 200 GB and more). We saw the add-on listed from US$2.60 a month (before taxes) on November 23, 2026, but could not confirm the exact price for 100 GB, so check the price shown to you before you pay. With about 100 GB extra you would have roughly 175 GB for about US$10 to US$15 a month in total. Add the disk from your OVHcloud control panel after the server is ready, or look for the option in the order page. If it is not offered in your order, ask OVHcloud support.
-2. **netcup VPS 1000**: 4 CPUs, 8 GB, 128 GB, about €14 a month month to month. Orderable.
+2. **netcup VPS 1000**: 4 CPUs, 8 GB, 128 GB, about €14 a month month to month. Its order page was live on November 23, 2026; we have not checked it since, and stock only shows at checkout. If VPS-2 is sold out, this is the next one to try.
 
 ## All the choices side by side
 
@@ -71,7 +71,7 @@ Nobody can promise, but here is what we see today:
 
 - Memory chips cost much more in 2026, pushing server prices up. Hetzner and netcup raised prices in 2026, and OVHcloud's newer VPS plans (June 2026) cost more than its older ones for the same size.
 - OVHcloud says it is limiting increases on its newer services, and has let existing customers keep their price for a set term if they renew before a deadline. Check OVHcloud's site for current terms.
-- As of November 23, 2026, we found no provider that has announced a 2027 increase, but we are watching.
+- As of December 1, 2026, we found no provider that has announced a 2027 increase, but we are watching.
 - **Until December 1, 2026**, OVHcloud offers up to 3 months of its upgraded (Premium) backup free. It is not a discount on the server, and it may cost money after the free period, so check before adding it. netcup may have December offers; we have not confirmed any.
 - If you are sure you will keep your server for a year, a **12-month** commitment is usually cheaper and keeps your price fixed for those 12 months.
 
